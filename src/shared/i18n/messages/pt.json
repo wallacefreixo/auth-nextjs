@@ -1,0 +1,31 @@
+{
+  "common": {
+    "appName": "Auth App",
+    "home": "Início",
+    "dashboard": "Painel",
+    "login": "Entrar",
+    "register": "Cadastrar",
+    "emailLabel": "E-mail",
+    "emailHelper": "Informe um e-mail válido",
+    "passwordLabel": "Senha",
+    "passwordHelper": "A senha deve ter ao menos 6 caracteres."
+  },
+  "login": {
+    "error": "Não foi possível realizar login."
+  },
+  "register": {
+    "error": "Não foi possível registrar usuário."
+  },
+  "dashboard": {
+    "description": "Você acessou uma rota protegida com sucesso.",
+    "logout": "Sair"
+  },
+  "theme": {
+    "toggle": "Alternar tema"
+  },
+  "LanguageSwitcher": {
+    "ariaLabel": "Alterar idioma",
+    "portuguese": "Português",
+    "english": "Inglês"
+  }
+}
